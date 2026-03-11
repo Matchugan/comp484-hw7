@@ -1,0 +1,105 @@
+/* Color Palette
+#13262f - Jet Black
+#CAC4CE - Pale Slate
+#F7ECE1 - Linen
+#1F2937 - charcoal
+*/
+
+
+
+h1,h2,h3 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}
+
+h1{
+    font-size: 2rem;
+    margin: 0;
+}
+h2{
+    font-size: 1.75rem;
+    margin-top: 0;
+    margin: 0;
+}
+
+/* Global styles 
+------------------------------------*/
+
+html{
+    box-sizing: border-box;
+}
+
+*, *:before, *:after{
+    box-sizing: inherit;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #1F2937;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    margin: 0;
+}
+
+.content-wrap{
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 50px;
+}
+
+
+/* Header & Footer 
+------------------------------------*/
+
+header, footer{
+    background-color: #13262f;
+    color: white;
+}
+
+footer{
+    text-align: center;
+}
+
+.content-info a{
+    padding: 10px;
+    display: inline-block;
+    overflow: hidden;
+}
+
+.profile-img{
+    /*width: 300px; */
+    border-radius: 50%;
+    /*float: left;
+    margin-right: 30px;*/
+}
+
+
+/*----having some error with headers alignment
+.column-narrow{
+    width: 30%;
+    float: left;
+    padding-right: 3%;
+    min-height: 175px;
+}
+
+.column-wide{
+    width: 70%;
+    float: left;
+    min-height: 225px;
+}
+*/
+
+/* Work Experience
+------------------------------------*/
+.experience{
+    background-color: #f7ece1;
+    color: #13262f;
+}
+
+
+/* Education
+------------------------------------*/
+.education{
+    background-color: #CAC4CE;
+
+}
